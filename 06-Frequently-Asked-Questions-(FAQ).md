@@ -1,6 +1,6 @@
 # ❓ Frequently Asked Questions (FAQ)
 
-Welcome to the NxtChain FAQ page! Here you'll find answers to some of the most common questions about NxtChain.
+Welcome to the NXTChain FAQ page! Here you'll find answers to some of the most common questions about NXTChain.
 
 ## 📝 General Questions
 
@@ -8,7 +8,7 @@ Welcome to the NxtChain FAQ page! Here you'll find answers to some of the most c
 
 NXTChain is a blockchain written in Go. It includes features such as block creation, transaction handling, and peer-to-peer synchronization.
 
-### What are the main features of NxtChain?
+### What are the main features of NXTChain?
 
 - Block creation
 - Transaction handling
@@ -59,4 +59,4 @@ To run tests, use the following command:
 go test -v ./...
 ```
 
-We hope this FAQ helps you get started with NxtChain! If you have any other questions, feel free to reach out to us on GitHub.
+We hope this FAQ helps you get started with NXTChain! If you have any other questions, feel free to reach out to us on GitHub.
