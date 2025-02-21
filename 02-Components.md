@@ -2,6 +2,8 @@
 
 The NXTChain project is based on multiple components. You can find explainations for those here.
 
+![image](https://github.com/user-attachments/assets/ff562668-f829-455b-a494-b24d859157cb)
+
 ## 🖥 Node Component Overview
 
 The node component in the NXTChain project is responsible for managing the blockchain network's peer-to-peer interactions, synchronization, and web interface. Here is a high-level overview of its main functionalities:
@@ -42,7 +44,10 @@ The miner component in the NXTChain project is responsible for mining new blocks
 
 ### Mining New Blocks
 
-The miner component continuously monitors the transaction pool and mines new blocks when there are transactions available. It creates new blocks, validates them, updates the UTXO database, and broadcasts the new blocks to the network.
+The miner component continuously monitors the transaction pool and mines new blocks when there are transactions available. It creates new blocks, validates them, updates the UTXO database, and broadcasts the new blocks to the network. If you manage to mine a block, you will be rewarded. The reward is calculated using this mathematic formula:
+
+![image](https://github.com/user-attachments/assets/f33f860b-434f-49fc-99ed-eb6b96871736)
+
 
 ### Peer-to-Peer Networking
 
