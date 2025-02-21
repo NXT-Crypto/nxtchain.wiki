@@ -53,4 +53,4 @@ If automatic builds without user inputs are required, you can add arguments afte
 
 If you are using Windows to build the NXTChain project, use a tool such as [Git Bash](https://git-scm.com/downloads/win) or [WSL](https://learn.microsoft.com/en-us/windows/wsl/install) to run the buildscript. A batch file for Windows is **NOT** provided.
 
-If you don't want to build the NXTChain yourself, you will always find built binaries from the latest commit on the [releases page](https://github.com/NXT-Crypto/nxtchain/releases/tag/latest). These files are automatically being build on GitHub, you can track the building process on the [actions page](https://github.com/NXT-Crypto/nxtchain/actions).
+If you don't want to build the NXTChain yourself, you will always find built binaries from the latest commit on the [releases page](https://github.com/NXT-Crypto/nxtchain/releases/tag/latest). These files are automatically being built on GitHub, you can track the building process on the [actions page](https://github.com/NXT-Crypto/nxtchain/actions).
